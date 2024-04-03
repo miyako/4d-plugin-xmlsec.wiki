@@ -16,3 +16,5 @@ default is `1.0.e`.
 * specify `xmldsig.prefixList` to set `ds:Signature/ds:SignedInfo/CanonicalizationMethod/InclusiveNamespaces@PrefixList` in case of `1.0.e` or `1.0.e.c`.
 
 * specify `xmldsig.refs[]` to add references. note that in previous version the property was singular.
+
+* specify `xmldsig.refs[].prefixList` to set `ds:Transforms/ds:Transform/InclusiveNamespaces@PrefixList` in case of `1.0.e` or `1.0.e.c`.
