@@ -2,7 +2,7 @@
 
 * specify `xmldsig.c14n` in params to set `dsig:Signature/SignedInfo/CanonicalizationMethod`.
 
-|||
+|value|description|
 |-|-|
 |1.0|xmlSecTransformInclC14NId|
 |1.0.c|xmlSecTransformInclC14NWithCommentsId|
